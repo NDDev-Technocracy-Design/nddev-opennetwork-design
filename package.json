@@ -7,7 +7,7 @@
   "engines": {
     "node": "26.13.1"
   },
-  "packageManager": "bun@1.4.4",
+  "packageManager": "bun@1.4.5",
   "scripts": {
     "derive": "node src/cli.ts derive",
     "build": "node src/cli.ts build",
@@ -30,7 +30,7 @@
     "@fontsource/ibm-plex-sans": "5.3.0",
     "@fontsource/ibm-plex-sans-arabic": "5.3.0",
     "@fontsource/noto-sans-sc": "5.3.1",
-    "@playwright/test": "1.64.1",
+    "@playwright/test": "1.65.1",
     "@terrazzo/parser": "2.10.0",
     "@types/fontkit": "2.0.9",
     "@types/node": "26.6.6",
