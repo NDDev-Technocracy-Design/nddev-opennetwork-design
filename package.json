@@ -22,7 +22,7 @@
     "test:browser": "playwright test"
   },
   "overrides": {
-    "minimatch": "11.0.9"
+    "minimatch": "11.0.10"
   },
   "devDependencies": {
     "@axe-core/playwright": "4.14.0",
