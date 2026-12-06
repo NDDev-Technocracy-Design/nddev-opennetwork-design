@@ -176,7 +176,7 @@ export function emitOpenNetwork(model: Model): Map<string, string> {
     );
   }
   for (const key of ["regular", "medium", "semibold"])
-    typography[`weight${key[0]?.toUpperCase()}${key.slice(1)}`] = scalar(
+    typography[`weight${key.charAt(0).toUpperCase()}${key.slice(1)}`] = scalar(
       take(`weight.${key}`).$value,
     );
   group("Typography", typography);
