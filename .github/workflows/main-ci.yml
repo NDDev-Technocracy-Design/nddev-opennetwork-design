@@ -128,7 +128,7 @@ jobs:
         with:
           persist-credentials: false
           fetch-depth: 0
-      - uses: NDDev-Technocracy-OpenNetwork/nddev-ci/actions/hosted-sdk@ea3848324ef742e989c85e48594fe49f6bc3adfb # v0.6.197
+      - uses: NDDev-Technocracy-OpenNetwork/nddev-ci/actions/hosted-sdk@e2f62251fb505083fbf7bfa423029179c98d5c02 # v0.6.202
         with:
           tools: zizmor@1.33.1
       - name: Install actionlint 1.7.12 and gitleaks 8.30.1, checked against their digests
