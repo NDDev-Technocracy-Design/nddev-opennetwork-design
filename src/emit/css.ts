@@ -40,7 +40,9 @@ function colorCss(v: Json): string {
   if (alpha === 1) return v["hex"].toUpperCase();
   const h = v["hex"].slice(1);
   if (alpha === 0 && h === "000000") return "transparent";
-  const [r, g, b] = [0, 2, 4].map((i) => parseInt(h.slice(i, i + 2), 16));
+  const r = parseInt(h.slice(0, 2), 16);
+  const g = parseInt(h.slice(2, 4), 16);
+  const b = parseInt(h.slice(4, 6), 16);
   return `rgb(${r} ${g} ${b} / ${num(alpha)})`;
 }
 

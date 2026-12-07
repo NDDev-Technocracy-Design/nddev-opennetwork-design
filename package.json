@@ -14,19 +14,16 @@
     "check": "node src/cli.ts check",
     "format": "prettier --write .",
     "format:check": "prettier --check .",
-    "lint": "eslint .",
-    "typecheck": "tsc --noEmit",
+    "lint": "biome lint --error-on-warnings . && oxlint --deny-warnings --type-aware --report-unused-disable-directives",
+    "typecheck": "node_modules/@typescript/native/bin/tsc --noEmit",
     "test": "vitest run",
     "verify": "bun run check && bun run format:check && bun run lint && bun run typecheck && bun run test",
     "generate": "node src/cli.ts generate",
     "test:browser": "playwright test"
   },
-  "overrides": {
-    "minimatch": "11.0.10"
-  },
   "devDependencies": {
     "@axe-core/playwright": "4.14.0",
-    "@eslint/js": "10.0.1",
+    "@biomejs/biome": "2.6.9",
     "@fontsource/ibm-plex-sans": "5.3.0",
     "@fontsource/ibm-plex-sans-arabic": "5.3.0",
     "@fontsource/noto-sans-sc": "5.3.1",
@@ -37,12 +34,10 @@
     "@typescript/native": "npm:typescript@7.0.2",
     "ajv": "8.20.0",
     "ajv-formats": "3.0.1",
-    "eslint": "10.15.0",
     "fontkit": "3.0.0",
-    "globals": "17.14.0",
+    "oxlint": "1.95.0",
+    "oxlint-tsgolint": "7.0.2009",
     "prettier": "3.10.1",
-    "typescript": "npm:@typescript/typescript6@6.0.2",
-    "typescript-eslint": "8.73.0",
     "vitest": "5.1.1"
   },
   "license": "Apache-2.0"

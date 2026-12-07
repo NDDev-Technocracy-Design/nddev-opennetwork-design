@@ -13,7 +13,9 @@ OpenNetwork color-view contract for launcher tools; the older Flutter class name
 the same model. `adapters/flutter` contains the authored Material application bindings and pubspec.
 `tests/flutter` contains their acceptance tests; generated packages include those tests.
 
-Source checks require no application build. Tests and toolchain checks run on execution hosts:
+Source checks require no application build. The TypeScript gate invokes the native compiler from
+`@typescript/native`; Biome and type-aware Oxlint lint the sources and tests. Prettier remains
+the formatter. Tests and toolchain checks run on execution hosts:
 
 - `just test`: generator behavior, launcher contracts, Flutter analysis and real widget tests.
 - `just test-browser`: reference components in four themes at narrow and wide viewports, axe checks,
