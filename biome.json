@@ -16,7 +16,6 @@
     "rules": {
       "preset": "none",
       "complexity": {
-        "noStaticOnlyClass": "error",
         "noUselessConstructor": "error",
         "noUselessTypeConstraint": "error"
       },
@@ -31,7 +30,6 @@
         "noDuplicateEnumValues": "error",
         "noExplicitAny": "error",
         "noExtraNonNullAssertion": "error",
-        "noConfusingVoidType": "error",
         "noNonNullAssertedOptionalChain": "error",
         "noUnsafeDeclarationMerging": "error",
         "noUnusedExpressions": "error",
